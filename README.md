@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=webdevkeshav" alt="webdevkeshav" /></a> </p>
 
-- 🌱 I’m currently learning **Nest.js**
+- 🌱 I’m currently learning **Spring Boot**
 
 - 🤝 I’m looking for **Full stack roles**
 
